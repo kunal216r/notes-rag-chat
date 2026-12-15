@@ -74,8 +74,8 @@ FastAPI backend (backend/main.py)
 
    ```bash
    python -m venv .venv
-   # Windows
-   .venv\Scripts\activate
+   # Windows (cmd)
+   .venv\Scripts\activate.bat
    # macOS / Linux
    source .venv/bin/activate
    ```

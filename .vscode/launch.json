@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Backend (FastAPI / uvicorn)",
+      "type": "python",
+      "module": "backend.main",
+      "port": 8000,
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Streamlit UI",
+      "type": "node",
+      "request": "launch",
+      "name": "Streamlit",
+      "program": "${workspaceFolder}/frontend/app.py",
+      "console": "integratedTerminal",
+      "args": ["--server.port=8501"]
+    }
+  ]
+}

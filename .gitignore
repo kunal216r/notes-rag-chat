@@ -17,7 +17,6 @@ ENV/
 !.env.example
 
 # IDE
-.vscode/
 .idea/
 
 # App data
